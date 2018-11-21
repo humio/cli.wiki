@@ -2,8 +2,8 @@
 
 ```
 humio users list
-humio users add thomas@humio.com --name="Thomas Anagrius" 
-humio users update thomas@humio.com --root=true
+humio users create <username> [--name=<name>] [--country=<code>] [--email=<email>] [--root=true] ...
+humio users update <username> ([-c] | [--create]) ... // Same arguments as create
 
 humio repo list --include-views
 humio repo rename <old> <new>
