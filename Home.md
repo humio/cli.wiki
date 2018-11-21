@@ -30,7 +30,7 @@ humio query-blacklist rm <blacklist-id>
 
 humio status [node]
   
-humio view list [--exclude-repos
+humio view list [--exclude-repos]
 humio view rename <old> <new>
 humio view show <name>
 humio view rm <name>
