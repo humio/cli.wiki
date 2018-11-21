@@ -30,7 +30,7 @@ humio query-blacklist rm <blacklist-id>
 
 humio status [node]
   
-humio view list [--exclude-repos]
+humio view list
 humio view rename <old> <new>
 humio view show <name>
 humio view rm <name>
@@ -39,4 +39,8 @@ humio view update --file=<path> ([-c] | [--create])
 humio dashboard pull <view> <name>
 humio dashboard push <view> (<file> | <url> | <github-path>) [--name=<name>] ([-u] | [--update])
 humio dashboard rm <view> <name>
+
+humio dashboard links list
+humio dashboard links add <name>
+humio dashboard links rm <name>
 ```
